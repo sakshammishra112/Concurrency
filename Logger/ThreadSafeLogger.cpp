@@ -1,4 +1,4 @@
-#include "ThreadSafeLogger.h"
+#include "ThreadSafeLogger.hpp"
 #include <chrono>
 #include <iomanip>
 #include <sstream>
